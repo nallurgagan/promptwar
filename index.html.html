@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>NOVA 2035 – The Intelligent University</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;700&family=Inter:wght@400;500&display=swap">
+<style>
+:root{--bg:#0a1228;--card:#111c3a;--card2:#16244a;--line:#243562;--tx:#e8eefc;--mut:#9fb0d4;--cy:#22d3ee;--bl:#3b82f6;--pu:#8b5cf6;--ok:#34d399;--warn:#fbbf24;color-scheme:dark;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(900px 500px at 85% -10%,#2a2170 0,transparent 60%),var(--bg);color:var(--tx);font:16px/1.55 Inter,system-ui,sans-serif;min-height:100vh}
+h1,h2,h3{font-family:Sora,Inter,system-ui,sans-serif;margin:0 0 .5rem;line-height:1.2}
+h1{font-size:1.6rem}h2{font-size:1.25rem}h3{font-size:1.02rem}
+.app{display:flex;min-height:100vh}
+nav{width:220px;padding:20px 14px;border-right:1px solid var(--line);position:sticky;top:0;height:100vh;flex:none}
+.logo{font:700 1.4rem Sora,sans-serif;padding:0 10px 4px;background:linear-gradient(90deg,var(--cy),var(--pu));-webkit-background-clip:text;background-clip:text;color:transparent}
+.tag{font-size:.78rem;color:var(--mut);padding:0 10px 18px}
+nav a{display:block;padding:10px 12px;border-radius:10px;color:var(--mut);text-decoration:none;margin-bottom:4px;font-weight:500}
+nav a:hover{background:var(--card)}nav a.on{background:var(--card2);color:var(--tx);box-shadow:inset 3px 0 var(--cy)}
+main{flex:1;padding:24px;max-width:1100px;min-width:0}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:18px}
+.hero{background:linear-gradient(120deg,#12306b,#2b1d6b);border-color:#3a4fa0}
+.mut{color:var(--mut)}.sm{font-size:.88rem}
+button,.btn{font:600 .95rem Inter,sans-serif;background:linear-gradient(90deg,var(--bl),var(--pu));color:#fff;border:0;border-radius:10px;padding:10px 16px;cursor:pointer;min-height:44px}
+button.ghost{background:transparent;border:1px solid var(--line);color:var(--tx)}
+button:hover{filter:brightness(1.12)}
+:focus-visible{outline:2px solid var(--cy);outline-offset:2px}
+input,select,textarea{width:100%;background:#0c1633;color:var(--tx);border:1px solid var(--line);border-radius:10px;padding:11px 12px;font:inherit;min-height:44px}
+label{display:block;font-size:.88rem;color:var(--mut);margin:10px 0 4px}
+.row{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.row>input{flex:1;min-width:200px}
+.bar{height:8px;background:#0c1633;border-radius:99px;overflow:hidden;margin:4px 0 10px}
+.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--cy),var(--bl));border-radius:99px}
+.pill{display:inline-block;font-size:.78rem;padding:2px 10px;border-radius:99px;border:1px solid var(--line);color:var(--cy);margin:2px 4px 2px 0}
+.pill.w{color:var(--warn)}.pill.g{color:var(--ok)}
+.src{border-left:3px solid var(--cy);padding:6px 12px;background:#0c1633;border-radius:0 8px 8px 0;margin-top:10px;font-size:.88rem}
+pre{background:#0c1633;border:1px solid var(--line);border-radius:10px;padding:12px;overflow-x:auto;font-size:.85rem;margin:8px 0}
+.q{margin:14px 0}.q label.o{display:flex;gap:8px;align-items:center;color:var(--tx);font-size:1rem;margin:4px 0;padding:8px 10px;border:1px solid var(--line);border-radius:10px;cursor:pointer}
+.q input{width:auto;min-height:0}
+.good{border-color:var(--ok)!important}.bad{border-color:#f87171!important}
+.steps{display:flex;gap:6px;margin:10px 0;flex-wrap:wrap}.steps span{padding:4px 12px;border-radius:99px;border:1px solid var(--line);font-size:.82rem;color:var(--mut)}.steps .d{color:#06231a;background:var(--ok);border-color:var(--ok)}
+.chips button{margin:0 6px 6px 0;min-height:36px;padding:6px 12px;font-size:.85rem}
+.sr{position:absolute;left:-9999px}
+@media(max-width:760px){
+.app{display:block}
+nav{position:fixed;bottom:0;left:0;right:0;top:auto;width:auto;height:auto;display:flex;gap:2px;padding:6px 6px calc(6px + env(safe-area-inset-bottom,0px));background:#0a1228f2;border-top:1px solid var(--line);border-right:0;z-index:5}
+nav a{flex:1;text-align:center;font-size:.7rem;padding:8px 2px;margin:0}.logo,.tag{display:none}
+main{padding:16px 14px 100px}h1{font-size:1.35rem}}
+@media(prefers-reduced-motion:no-preference){.card{transition:border-color .2s}.card:hover{border-color:#3a4fa0}}
+</style></head><body>
+<div class="app">
+<nav aria-label="Main"><div class="logo">NOVA 2035</div><div class="tag">One student. One intelligent campus. Infinite possibilities.</div>
+<a href="#dashboard" data-v="dashboard">Dashboard</a><a href="#learn" data-v="learn">Learn</a><a href="#campus" data-v="campus">Campus Desk</a><a href="#skills" data-v="skills">Skill Compass</a><a href="#wellbeing" data-v="wellbeing">Well-being</a></nav>
+<main id="main" tabindex="-1"></main>
+</div>
+<script>
+/* ===== Sample data (fictional). In production this lives in JSON/DB behind a server. ===== */
+const STUDENT={name:"Gagan",course:"B.Tech Engineering",year:"Second year",goal:"AI Engineer",id:"DEMO-2035-0042",cgpa:8.4,credits:[62,160],
+courses:[["Data Structures",72],["Discrete Mathematics",64],["Probability & Statistics",58],["Digital Logic",81]]};
+const FAQS=[
+{id:"FAQ-FEE-01",src:"Fee Office Handbook (sample) §2.1",t:"Fee receipt",kw:"fee receipt download duplicate payment paid proof challan",a:"Fee receipts are available in the student portal under Finance → Receipts. If a receipt is missing, raise a Fee Receipt request and the Fee Office issues a duplicate within 2 working days."},
+{id:"FAQ-FEE-02",src:"Fee Office Handbook (sample) §3.4",t:"Late fee",kw:"late fee fine deadline due date penalty installment",a:"A late fee of 2% per week applies after the due date. Students can request a one-time instalment plan before the deadline."},
+{id:"FAQ-DOC-01",src:"Registrar Guide (sample) §1.2",t:"Bonafide certificate",kw:"bonafide certificate letter proof student enrolment visa bank",a:"Bonafide certificates are issued by the Registrar's Office in 3 working days. Raise a request and state the purpose."},
+{id:"FAQ-DOC-02",src:"Registrar Guide (sample) §4.1",t:"Transcript",kw:"transcript marksheet grade card official results",a:"Official transcripts take 5 working days. Digital copies are free; printed copies cost a nominal fee."},
+{id:"FAQ-LIB-01",src:"Library Rules (sample) §2",t:"Library borrowing",kw:"library book borrow issue return renew loan",a:"Undergraduates may borrow 4 books for 14 days and renew twice online. Overdue books incur a daily fine."},
+{id:"FAQ-HOS-01",src:"Hostel Manual (sample) §5",t:"Hostel room change",kw:"hostel room change allocation warden roommate accommodation",a:"Room change requests are reviewed by the Hostel Warden at the start of each semester, subject to availability."},
+{id:"FAQ-EXM-01",src:"Exam Rules (sample) §7",t:"Revaluation",kw:"exam revaluation recheck re-evaluation marks result appeal",a:"Apply for revaluation within 7 days of result publication through the Exam Cell. A fee applies per paper."}];
+const TOPICS={
+recursion:{kw:"recursion recursive function calls itself base case factorial",src:"Data Structures Unit 4 (sample notes)",
+ ex:"Recursion is when a function solves a problem by calling itself on a smaller version of the same problem. Think of Russian nesting dolls: you open one doll, find a smaller doll, and repeat until you reach the smallest doll that cannot be opened. That smallest doll is the <b>base case</b>; opening the next doll is the <b>recursive case</b>.",
+ code:"def factorial(n):\n    if n <= 1:          # base case: stop here\n        return 1\n    return n * factorial(n - 1)  # smaller problem\n\nfactorial(4)  # 4*3*2*1 = 24",
+ quiz:[["What stops a recursive function from running forever?",["A loop","The base case","A global variable"],1],["What is factorial(3) using the function above?",["3","6","9"],1],["Each recursive call should work on…",["The same input","A smaller or simpler input","A random input"],1]]},
+bigo:{kw:"big o complexity time efficiency notation runtime n log",src:"Data Structures Unit 1 (sample notes)",
+ ex:"Big-O describes how an algorithm's work grows as the input grows. It ignores small details and asks: if the input becomes 10× larger, how much slower does it get? Looking through a list one item at a time is <b>O(n)</b>; jumping to an item by its index is <b>O(1)</b>.",
+ code:"def has_item(items, x):\n    for i in items:     # runs up to n times -> O(n)\n        if i == x:\n            return True\n    return False",
+ quiz:[["Scanning every item in a list once is…",["O(1)","O(n)","O(n²)"],1],["Big-O mainly describes…",["Exact seconds taken","How work grows with input size","Memory brand"],1],["Reading list[5] directly is…",["O(1)","O(n)","O(log n)"],0]]},
+neural:{kw:"neural network deep learning neuron layers weights machine learning ai model training",src:"Intro to ML (sample notes) Week 2",
+ ex:"A neural network is a stack of simple maths units called neurons. Each neuron multiplies its inputs by <b>weights</b>, adds them up, and passes the result on. Training means nudging the weights, example by example, until the network's guesses get closer to the right answers. Like adjusting many tiny dials until a radio tunes in.",
+ code:"# one neuron\ndef neuron(x, w, b):\n    return max(0, sum(i*j for i, j in zip(x, w)) + b)  # ReLU\n\nneuron([1.0, 2.0], [0.5, -0.2], 0.1)  # 0.2",
+ quiz:[["During training, what changes?",["The weights","The dataset size","The programming language"],0],["A neuron computes…",["A weighted sum of its inputs","A database query","A random number"],0],["Training aims to…",["Increase errors","Reduce the gap between guesses and answers","Delete layers"],1]]}};
+const CAREERS={
+"AI Engineer":{skills:{"Python":70,"Data Structures":65,"Math & Statistics":60,"Machine Learning":60,"Deep Learning":55,"Git":50,"SQL":40},proj:{"Machine Learning":["Spam classifier","Train a scikit-learn model that labels messages as spam or not, then report precision and recall on a held-out test set."],"Deep Learning":["Handwritten digit recogniser","Build a small neural network on the MNIST digits and plot accuracy per epoch."],"Math & Statistics":["Probability notebook","Simulate coin and dice experiments in Python and compare results with theory."],"Data Structures":["Recursion playground","Implement factorial, Fibonacci and binary search recursively, with tests."],"SQL":["Campus data queries","Design a 3-table campus database and write 8 queries."],"Git":["Portfolio repo","Publish your projects on Git with a clear README."],"Python":["CLI study planner","Build a command-line planner that stores tasks in a file."]}},
+"Data Analyst":{skills:{"Python":60,"SQL":65,"Statistics":60,"Visualisation":55,"Excel":50},proj:{"SQL":["Sales dashboard queries","Write queries answering 8 business questions on a sample sales table."],"Statistics":["A/B test report","Analyse a sample A/B test and explain whether the result is significant."],"Visualisation":["Campus trends chart","Chart sample enrolment data and write three insights."],"Python":["Data cleaning script","Clean a messy CSV with pandas."],"Excel":["Budget model","Build a monthly budget with pivot tables."]}},
+"Web Developer":{skills:{"HTML/CSS":65,"JavaScript":65,"Git":55,"APIs":55,"Databases":50},proj:{"JavaScript":["Interactive quiz app","Build a quiz with scoring in plain JavaScript."],"APIs":["Weather widget","Fetch and display a forecast from a public API."],"Databases":["Notes app backend","Add create/read/delete notes with a database."],"HTML/CSS":["Responsive portfolio","Build a mobile-first personal site."],"Git":["Open-source fix","Fork a small repo and submit a documentation fix."]}}};
+const PROFILE={"Python":70,"Data Structures":55,"Math & Statistics":50,"Statistics":50,"Machine Learning":25,"Deep Learning":10,"Git":60,"SQL":40,"Visualisation":35,"Excel":45,"HTML/CSS":50,"JavaScript":40,"APIs":20,"Databases":30};
+/* ===== State (in memory only) ===== */
+const S={goal:STUDENT.goal,req:[{id:"REQ-1001",type:"Bonafide certificate",note:"Bank account opening",step:1}],prof:{...PROFILE},learn:null,campus:null,ai:"offline"};
+const $=s=>document.querySelector(s),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const STEPS=["Submitted","In review","Ready"];
+const tok=s=>s.toLowerCase().replace(/[^a-z0-9 ]/g," ").split(/\s+/).filter(w=>w.length>2);
+function score(q,txt){const t=new Set(tok(txt));return tok(q).filter(w=>t.has(w)||[...t].some(x=>x.startsWith(w.slice(0,5))&&w.length>4)).length}
+function best(q,list,f){let b=null,s=0;list.forEach(i=>{const c=score(q,f(i));if(c>s){s=c;b=i}});return b}
+/* Optional LLM hook: expects a server route /api/nova that reads the key from an environment variable.
+   If it is missing or fails, the local grounded engine answers instead. */
+async function llm(prompt){try{const c=new AbortController();setTimeout(()=>c.abort(),2500);const r=await fetch("/api/nova",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({prompt}),signal:c.signal});if(!r.ok)throw 0;S.ai="live";return (await r.json()).text}catch(e){S.ai="offline";return null}}
+/* ===== Views ===== */
+const V={};
+V.dashboard=()=>{const p=Object.entries(CAREERS[S.goal].skills),done=p.filter(([k,v])=>S.prof[k]>=v).length;
+return`<h1>Good afternoon, ${STUDENT.name}</h1>
+<div class="grid">
+<section class="card hero" style="grid-column:1/-1"><div class="row"><div style="flex:1;min-width:230px"><span class="pill">Today's recommendation</span><h2>Recursion in 15 minutes</h2><p class="mut">Data Structures is your lowest-progress course path toward ${esc(S.goal)}. Unit 4 starts next week, so a short lesson now will help.</p><button onclick="go('learn','recursion')">Start lesson</button></div></div></section>
+<section class="card"><h3>${esc(STUDENT.name)} · profile</h3><p class="sm mut">${STUDENT.course} · ${STUDENT.year}<br>ID ${STUDENT.id} (fictional)<br>Career goal: ${esc(S.goal)}</p><div class="sm">CGPA ${STUDENT.cgpa} · ${STUDENT.credits[0]}/${STUDENT.credits[1]} credits</div><div class="bar" role="progressbar" aria-valuenow="${STUDENT.credits[0]}" aria-valuemax="${STUDENT.credits[1]}"><i style="width:${STUDENT.credits[0]/STUDENT.credits[1]*100}%"></i></div></section>
+<section class="card"><h3>Academic progress</h3>${STUDENT.courses.map(c=>`<div class="sm">${c[0]} <span class="mut">${c[1]}%</span></div><div class="bar"><i style="width:${c[1]}%"></i></div>`).join("")}</section>
+<section class="card"><h3>Pending service requests</h3>${S.req.filter(r=>r.step<2).map(r=>`<div class="sm"><b>${esc(r.id)}</b> ${esc(r.type)} <span class="pill w">${STEPS[r.step]}</span></div>`).join("")||'<p class="sm mut">Nothing pending.</p>'}<button class="ghost" onclick="go('campus')">Open Campus Desk</button></section>
+<section class="card"><h3>Skill development</h3><p class="sm mut">${done} of ${p.length} ${esc(S.goal)} skills at target level.</p><div class="bar"><i style="width:${done/p.length*100}%"></i></div><button class="ghost" onclick="go('skills')">Open Skill Compass</button></section>
+<section class="card" style="grid-column:1/-1"><h3>Ask NOVA</h3><form class="row" onsubmit="ask(event)"><label class="sr" for="aq">Ask NOVA</label><input id="aq" placeholder="Try: explain recursion, or how do I get a fee receipt?" autocomplete="off"><button>Ask</button></form><div id="aout" class="sm mut" aria-live="polite" style="margin-top:8px"></div></section>
+</div>`};
+function ask(e){e.preventDefault();const q=$("#aq").value.trim();if(!q)return;
+const t=best(q,Object.entries(TOPICS),x=>x[1].kw+" "+x[0]),f=best(q,FAQS,x=>x.kw+" "+x.t),st=t?score(q,t[1].kw+" "+t[0]):0,sf=f?score(q,f.kw+" "+f.t):0;
+if(!st&&!sf){$("#aout").innerHTML="I can help with course concepts (Learn), university services (Campus Desk) or careers (Skill Compass). Try rephrasing, or open a module.";return}
+if(st>=sf)go("learn",t[0],q);else go("campus",null,q)}
+V.learn=()=>{const L=S.learn;return`<h1>NOVA Learn</h1><p class="mut">Ask about a course concept and get a plain-language explanation, an example and a 3-question quiz.</p>
+<div class="card"><form class="row" onsubmit="learnAsk(event)"><label class="sr" for="lq">Your question</label><input id="lq" placeholder="e.g. Explain recursion" value="${esc(L?.q||"")}" autocomplete="off"><button>Explain</button></form>
+<div class="chips" style="margin-top:10px"><span class="sm mut">Sample topics: </span>${Object.keys(TOPICS).map(k=>`<button class="ghost" onclick="learnTopic('${k}')">${k}</button>`).join("")}</div></div>
+<div id="lout" style="margin-top:16px">${L?learnView():""}</div>`};
+function learnView(){const L=S.learn;if(!L.t)return`<div class="card"><h3>I couldn't find that in the sample course materials</h3><p class="sm mut">Try one of the sample topics above: recursion, bigo or neural networks. Your question was not sent anywhere.</p></div>`;
+const T=TOPICS[L.t];return`<div class="card"><span class="pill">${L.t}</span><span class="pill ${S.ai=="live"?"g":"w"}">${S.ai=="live"?"AI tutor":"Offline tutor: course notes"}</span><h2>Explained simply</h2><p>${T.ex}</p><h3>Example</h3><pre>${esc(T.code)}</pre><div class="src">Source: ${T.src}</div></div>
+<div class="card" style="margin-top:16px"><h2>Quick quiz</h2><form onsubmit="quizDone(event)">${T.quiz.map((q,i)=>`<fieldset class="q" style="border:0;padding:0;margin:14px 0"><legend><b>${i+1}. ${esc(q[0])}</b></legend>${q[1].map((o,j)=>`<label class="o ${L.res?(j==q[2]?"good":(L.ans[i]==j?"bad":"")):""}"><input type="radio" name="q${i}" value="${j}" ${L.ans&&L.ans[i]==j?"checked":""} ${L.res?"disabled":""}> ${esc(o)}</label>`).join("")}</fieldset>`).join("")}
+${L.res?`<div class="card hero"><h3>Score: ${L.score} / 3</h3><p class="sm">${L.score==3?"Excellent. You are ready for the next topic.":L.score==2?"Good progress. Review the base case idea once more.":"Re-read the explanation and try again."}</p><button type="button" onclick="learnTopic('${L.t}')">Retake quiz</button></div>`:`<button>Submit quiz</button>`}</form></div>`}
+async function learnAsk(e){e.preventDefault();const q=$("#lq").value.trim();if(!q)return;const t=best(q,Object.entries(TOPICS),x=>x[1].kw+" "+x[0]);S.learn={q,t:t?t[0]:null};$("#lout").innerHTML='<div class="card">Thinking…</div>';await llm(q);$("#lout").innerHTML=learnView()}
+function learnTopic(k,q){S.learn={q:q||"Explain "+k,t:k};render()}
+function quizDone(e){e.preventDefault();const T=TOPICS[S.learn.t],f=new FormData(e.target),ans=T.quiz.map((_,i)=>f.get("q"+i)===null?-1:+f.get("q"+i));if(ans.includes(-1)){alert("Please answer all three questions.");return}
+S.learn.ans=ans;S.learn.score=ans.filter((a,i)=>a==T.quiz[i][2]).length;S.learn.res=true;$("#lout").innerHTML=learnView()}
+V.campus=()=>{const C=S.campus;return`<h1>NOVA Campus Desk</h1><p class="mut">Answers come only from sample university documents. Requests are simulated and not connected to any real system.</p>
+<div class="grid"><section class="card"><h2>Ask a question</h2><form class="row" onsubmit="campusAsk(event)"><label class="sr" for="cq">Question</label><input id="cq" value="${esc(C?.q||"")}" placeholder="e.g. How do I get a fee receipt?" autocomplete="off"><button>Search</button></form>
+<div class="chips" style="margin-top:10px">${["How do I get a fee receipt?","Bonafide certificate","Hostel room change"].map(x=>`<button class="ghost" onclick="$('#cq').value='${x}';campusAsk()">${x}</button>`).join("")}</div><div id="cout" aria-live="polite">${C?campusView():""}</div></section>
+<section class="card"><h2>Create a service request</h2><form onsubmit="mkReq(event)"><label for="rt">Request type</label><select id="rt">${["Fee receipt","Bonafide certificate","Transcript","Hostel room change","Revaluation"].map(x=>`<option ${C?.suggest==x?"selected":""}>${x}</option>`).join("")}</select><label for="rn">Details</label><textarea id="rn" rows="3" placeholder="Purpose or semester"></textarea><p style="margin:12px 0 0"><button>Submit request</button></p></form><div id="rout" aria-live="polite"></div></section></div>
+<section class="card" style="margin-top:16px"><h2>My requests</h2>${reqList()}</section>`};
+function campusView(){const C=S.campus;if(!C.hit)return`<div class="src">No answer found in the sample documents. Create a request so a staff member can help.</div>`;return`<h3 style="margin-top:14px">${esc(C.hit.t)}</h3><p>${esc(C.hit.a)}</p><div class="src">Source: ${esc(C.hit.src)} · ${C.hit.id}</div>`}
+function campusAsk(e){e&&e.preventDefault();const q=$("#cq").value.trim();if(!q)return;const hit=best(q,FAQS,x=>x.kw+" "+x.t);S.campus={q,hit,suggest:hit?(hit.t.includes("receipt")?"Fee receipt":hit.t.includes("Bonafide")?"Bonafide certificate":hit.t=="Transcript"?"Transcript":hit.t.includes("Hostel")?"Hostel room change":hit.t=="Revaluation"?"Revaluation":null):null};$("#cout").innerHTML=campusView();if(S.campus.suggest)$("#rt").value=S.campus.suggest}
+function reqList(){return S.req.map(r=>`<div style="margin-bottom:14px"><b>${esc(r.id)}</b> · ${esc(r.type)} <span class="sm mut">${esc(r.note||"")}</span><div class="steps">${STEPS.map((s,i)=>`<span class="${i<=r.step?"d":""}">${s}</span>`).join("")}</div>${r.step<2?`<button class="ghost" onclick="adv('${r.id}')">Advance status (demo)</button>`:'<span class="sm mut">Simulated: ready for collection.</span>'}</div>`).join("")}
+function mkReq(e){e.preventDefault();const id="REQ-"+(1002+S.req.length-1+Math.floor(Math.random()*0));const r={id,type:$("#rt").value,note:$("#rn").value.trim(),step:0};S.req.push(r);render();$("#rout").innerHTML=`<div class="src" style="border-color:var(--ok)">Request ${r.id} created (simulated). Status: Submitted. Expected turnaround is in the source document.</div>`;}
+function adv(id){const r=S.req.find(x=>x.id==id);if(r&&r.step<2)r.step++;render()}
+V.skills=()=>{const sk=CAREERS[S.goal].skills,miss=Object.entries(sk).filter(([k,v])=>S.prof[k]<v).sort((a,b)=>(S.prof[a[0]]-a[1])-(S.prof[b[0]]-b[1])),top=miss[0],pr=top?CAREERS[S.goal].proj[top[0]]:null;
+return`<h1>NOVA Skill Compass</h1><p class="mut">Compares ${STUDENT.name}'s sample profile with the skills for a career.</p>
+<div class="card"><label for="cg">Career goal</label><select id="cg" onchange="S.goal=this.value;render()">${Object.keys(CAREERS).map(c=>`<option ${c==S.goal?"selected":""}>${c}</option>`).join("")}</select></div>
+<div class="grid" style="margin-top:16px"><section class="card"><h2>Skill progress</h2>${Object.entries(sk).map(([k,v])=>{const c=S.prof[k],ok=c>=v;return`<div class="sm"><b>${k}</b> <span class="mut">${c}% / target ${v}%</span> <span class="pill ${ok?"g":"w"}">${ok?"Met":"Gap"}</span></div><div class="bar"><i style="width:${c}%"></i></div>`}).join("")}</section>
+<section><div class="card"><h2>Missing skills</h2>${miss.length?miss.map(([k])=>`<span class="pill w">${k}</span>`).join(""):'<p class="sm">All target levels met. Great work!</p>'}</div>
+<div class="card" style="margin-top:16px"><h2>Mini-project for you</h2>${pr?`<h3>${pr[0]}</h3><p>${pr[1]}</p><p class="sm mut">Targets your biggest gap: ${top[0]}. Estimated 6–8 hours.</p><button onclick="S.prof['${top[0]}']=Math.min(100,S.prof['${top[0]}']+10);render()">Mark practice done (+10%)</button>`:'<p class="sm mut">Pick another career to get a new project.</p>'}</div></section></div>`};
+V.wellbeing=()=>`<h1>NOVA Well-being</h1><p class="mut">Prototype. NOVA does not diagnose, assess or interpret feelings. This is only a prompt to pause and a path to real people.</p>
+<div class="grid"><section class="card"><h2>Optional check-in</h2><p class="sm mut">Totally voluntary. Nothing is stored or shared.</p><div id="ck"><div class="chips">${["Good","Okay","Not great"].map(x=>`<button class="ghost" onclick="ck('${x}')">${x}</button>`).join("")}</div></div></section>
+<section class="card"><h2>Talk to a person</h2><p class="sm">These contacts are samples for the prototype:</p><ul class="sm"><li>Student Counselling Centre (sample): Admin Block, Room 12, Mon–Fri 9–5</li><li>Dean of Students office (sample)</li><li>Tele-MANAS (India, free, 24×7): <b>14416</b></li></ul><p class="sm mut">If you or someone else may be in danger, contact local emergency services right away.</p></section></div>`;
+function ck(x){$("#ck").innerHTML=`<p>Thanks for checking in. Whatever your day looks like, you can speak with student support any time.</p><button class="ghost" onclick="render()">Reset</button>`}
+/* ===== Router ===== */
+function go(v,t,q){if(t)S.learn={q:q||"Explain "+t,t};if(v=="campus"&&q){location.hash="campus";S.campus=null;render();$("#cq").value=q;campusAsk();return}location.hash=v;render()}
+function render(){const v=(location.hash||"#dashboard").slice(1),view=V[v]?v:"dashboard";$("#main").innerHTML=V[view]();document.querySelectorAll("nav a").forEach(a=>a.classList.toggle("on",a.dataset.v==view));document.title="NOVA 2035 · "+view}
+addEventListener("hashchange",render);render();
+</script></body></html>
